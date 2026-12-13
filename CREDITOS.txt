@@ -1,0 +1,61 @@
+KEROSENE · TRADUCCIÓN AL ESPAÑOL (LATAM) — CRÉDITOS
+===================================================
+
+Traducción al español latinoamericano (es-419) y paquete de distribución:
+  cizana9804
+  https://github.com/cizana9804
+  Apoyo opcional: https://buymeacoffee.com/cizana9804
+
+PROYECTO ORIGINAL
+-----------------
+Kerosene 0.10.2-alpha
+  Autor: ACDevkit y los colaboradores de Kerosene
+  Licencia: MIT (ver LICENSE)
+  Código: https://github.com/ACDevkit/Kerosene
+  Espejo: https://git.kerosene.gg/ACDevKit/Kerosene
+  Web: https://kerosene.gg
+  Esta traducción no está afiliada ni respaldada por ACDevkit ni por el equipo de Kerosene.
+
+SISTEMA DE TRADUCCIONES
+-----------------------
+xuanwoa (https://github.com/xuanwoa), pull request #15 de Kerosene:
+  - el sistema de traducciones (src/i18n.cpp, data/locales, docs/TRANSLATING.md,
+    tools/validate_locales.py);
+  - la traducción al chino simplificado (zh-CN), sobre la que se apoya esta traducción.
+wangziyi12939:
+  - el trabajo independiente de zh-CN (ancho y salto de línea CJK, títulos no latinos
+    dibujados con la fuente normal), que sigue el texto chino.
+
+VICEHOOK Y TERCEROS
+-------------------
+Ethan Aldrich / ViceHook (MIT): https://github.com/0x000NULL/vicehook
+  El hook, el overlay y las llamadas de spawn sobre las que corre Kerosene.
+ScriptHook VI / GTA VI NativeDB (CC BY 4.0): https://github.com/modpapi/scripthook-vi
+  Nombres y firmas de natives.
+GTA VI Landmarks Data (CC BY 4.0), gtadb.org y colaboradores:
+  Posiciones de las ubicaciones.
+MinHook (BSD 2-Clause), Tsuda Kageyu: enlazado por ViceHook.
+SDL 3 (zlib), libsdl.org: solo en el paquete larp original de Kerosene; no se incluye aquí.
+
+COLABORADORES DE KEROSENE
+-------------------------
+La lista completa está en el README.md y en release\THIRD-PARTY.txt del proyecto original.
+Entre otros:
+  Gamen0ut, lixiangwuxian, Kyuhl, Marek-Codex, Modmee, KLVS, Z-ROX, holdmysocks,
+  wangziyi12939, dschmidt10, NaVAWU, lemonteaau, arcalone, nvianin, woxa99, KillianG,
+  letilav0/VISE, oakboat/gta6master, worldsmithh y los colaboradores de worldsmith,
+  ChuangHoward902, openrage y los autores de los emuladores (VODKA, larp/LarpCity,
+  VIctory, darner, foxhound, Ocean Drive, MiniXS, Nerr, bandaid y demás).
+
+AGRADECIMIENTOS
+---------------
+A ACDevkit y a todo el equipo de Kerosene por mantener el menú abierto (MIT) y por el
+sistema de traducciones; a xuanwoa por hacer posible que un menú de GTA VI hable otros
+idiomas; a la comunidad hispanohablante de GTA VI en PC por las pruebas y el feedback;
+y a los autores de los emuladores por hacer posible jugar en PC.
+
+AVISO
+-----
+Este paquete es una traducción comunitaria no oficial. No está afiliado a Rockstar Games
+ni a Take-Two Interactive. GTA y Grand Theft Auto son marcas de sus propietarios. No se
+incluyen archivos del juego. Úsalo solo con tu copia legal del juego y en modo historia.

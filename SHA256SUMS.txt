@@ -1,0 +1,5 @@
+fa6f27f601b7d9a9125fdf057346b354a1bb494de01c286141882e87c7946d5f  archivos/Kerosene.asi
+ed6971c47c04f416ab51596382d6cd7a67c020128ebe3a73f0ea901f877544a5  archivos/Kerosene/locales/es-419.ini
+5d2ff57039a106130996d2184c865babca89fbb6d8f63ae974c547465ca395eb  archivos/Kerosene/locales/en-US.ini
+d87c9bcca646634a0d5c78fc8565f183d339f0708e4dca4780a561ed1c718165  archivos/Kerosene/locales/zh-CN.ini
+f6316609ecdd421b97e405ee3d4e06e377ff47fca3b0bdf4be47e563ee67d3a7  TERCEROS.txt
